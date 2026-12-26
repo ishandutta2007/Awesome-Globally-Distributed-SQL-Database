@@ -76,73 +76,73 @@ The globally distributed SQL and NewSQL database market is estimated at **$17B�
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Apache-2.0 geo-distributed, replicated MPP columnar SQL OLAP engine querying billions of rows globally in sub-second latency.
 
-- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
   Apache-2.0 CNCF graduated distributed NewSQL HTAP database combining a stateless MySQL-protocol SQL layer (TiDB in Go) with a Raft-replicated transactional key-value store (TiKV in Rust) and Placement Rules in SQL.
 
-- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   BSL-1.1 / open-source cloud-native distributed SQL database written in Go automatically splitting data into 64 MB Raft-replicated ranges with multi-region survival goals and serializable transactions.
 
-- **[Dolt (`dolthub/dolt`)](https://github.com/dolthub/dolt)** [![GitHub stars](https://img.shields.io/github/stars/dolthub/dolt?style=social&color=white)](https://github.com/dolthub/dolt/stargazers)  
+- **[Dolt (`dolthub/dolt`)](https://github.com/dolthub/dolt)** [![GitHub_Stars](https://img.shields.io/github/stars/dolthub/dolt?style=social&color=white)](https://github.com/dolthub/dolt/stargazers)  
   Apache-2.0 Git-for-data SQL database with MySQL compatibility, distributed branch/merge workflows, and multi-region replication.
 
-- **[Neon (`neondatabase/neon`)](https://github.com/neondatabase/neon)** [![GitHub stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
+- **[Neon (`neondatabase/neon`)](https://github.com/neondatabase/neon)** [![GitHub_Stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
   Apache-2.0 open-source serverless PostgreSQL storage engine separating stateless Postgres compute from a distributed, copy-on-write `Pageserver` and Raft-like `Safekeepers` WAL service.
 
-- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   CNCF graduated Apache-2.0 horizontal sharding and clustering system for MySQL (powering PlanetScale, Slack, and YouTube) supporting geo-sharded keyspaces, VTGate routing, and VReplication.
 
-- **[Apache ShardingSphere (`apache/shardingsphere`)](https://github.com/apache/shardingsphere)** [![GitHub stars](https://img.shields.io/github/stars/apache/shardingsphere?style=social&color=white)](https://github.com/apache/shardingsphere/stargazers)  
+- **[Apache ShardingSphere (`apache/shardingsphere`)](https://github.com/apache/shardingsphere)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/shardingsphere?style=social&color=white)](https://github.com/apache/shardingsphere/stargazers)  
   Apache-2.0 distributed database ecosystem acting as a transparent proxy or JDBC driver to shard, read-write split, and geo-route existing MySQL, PostgreSQL, and SQL Server clusters.
 
-- **[rqlite (`rqlite/rqlite`)](https://github.com/rqlite/rqlite)** [![GitHub stars](https://img.shields.io/github/stars/rqlite/rqlite?style=social&color=white)](https://github.com/rqlite/rqlite/stargazers)  
+- **[rqlite (`rqlite/rqlite`)](https://github.com/rqlite/rqlite)** [![GitHub_Stars](https://img.shields.io/github/stars/rqlite/rqlite?style=social&color=white)](https://github.com/rqlite/rqlite/stargazers)  
   MIT-licensed lightweight, user-friendly distributed relational database built on SQLite and HashiCorp Raft consensus for fault-tolerant, globally replicated metadata and edge clusters.
 
-- **[libSQL (`tursodatabase/libsql`)](https://github.com/tursodatabase/libsql)** [![GitHub stars](https://img.shields.io/github/stars/tursodatabase/libsql?style=social&color=white)](https://github.com/tursodatabase/libsql/stargazers)  
+- **[libSQL (`tursodatabase/libsql`)](https://github.com/tursodatabase/libsql)** [![GitHub_Stars](https://img.shields.io/github/stars/tursodatabase/libsql?style=social&color=white)](https://github.com/tursodatabase/libsql/stargazers)  
   MIT-licensed open-source fork of SQLite created by Turso adding primary-to-edge replication (`sqld`), WebSockets/HTTP wire protocols, WebAssembly UDFs, and embedded read replicas.
 
-- **[TiKV (`tikv/tikv`)](https://github.com/tikv/tikv)** [![GitHub stars](https://img.shields.io/github/stars/tikv/tikv?style=social&color=white)](https://github.com/tikv/tikv/stargazers)  
+- **[TiKV (`tikv/tikv`)](https://github.com/tikv/tikv)** [![GitHub_Stars](https://img.shields.io/github/stars/tikv/tikv?style=social&color=white)](https://github.com/tikv/tikv/stargazers)  
   CNCF graduated Apache-2.0 distributed transactional key-value database written in Rust using Raft consensus, serving as the storage engine for TiDB and geo-distributed SQL workloads.
 
-- **[FoundationDB (`apple/foundationdb`)](https://github.com/apple/foundationdb)** [![GitHub stars](https://img.shields.io/github/stars/apple/foundationdb?style=social&color=white)](https://github.com/apple/foundationdb/stargazers)  
+- **[FoundationDB (`apple/foundationdb`)](https://github.com/apple/foundationdb)** [![GitHub_Stars](https://img.shields.io/github/stars/apple/foundationdb?style=social&color=white)](https://github.com/apple/foundationdb/stargazers)  
   Apache-2.0 distributed, ordered transactional key-value store engineered by Apple with strict serializability and deterministic simulation testing—powering SQL layers like Record Layer.
 
-- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
   Apache-2.0 modern MPP analytical SQL database for real-time analytics with MySQL protocol compatibility and distributed storage-compute separation.
 
-- **[Citus (`citusdata/citus`)](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+- **[Citus (`citusdata/citus`)](https://github.com/citusdata/citus)** [![GitHub_Stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
   AGPL-3.0 PostgreSQL extension transforming Postgres into a horizontally sharded distributed database via hash-distributed tables, reference tables, and parallel scatter-gather execution.
 
-- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
   Apache-2.0 next-generation sub-second MPP SQL database for real-time, multi-dimensional, and geo-distributed OLAP analytics.
 
-- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub_Stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
   Apache-2.0 open-source distributed PostgreSQL-compatible database built atop a Raft-replicated, auto-sharded DocDB storage engine supporting row-level geo-partitioning and active-active xCluster sync.
 
-- **[OceanBase (`oceanbase/oceanbase`)](https://github.com/oceanbase/oceanbase)** [![GitHub stars](https://img.shields.io/github/stars/oceanbase/oceanbase?style=social&color=white)](https://github.com/oceanbase/oceanbase/stargazers)  
+- **[OceanBase (`oceanbase/oceanbase`)](https://github.com/oceanbase/oceanbase)** [![GitHub_Stars](https://img.shields.io/github/stars/oceanbase/oceanbase?style=social&color=white)](https://github.com/oceanbase/oceanbase/stargazers)  
   Apache-2.0 enterprise-grade distributed relational database built in C++ with Paxos consensus, geo-distributed multi-zone deployment ("Three Regions, Five Centers"), and MySQL/Oracle compatibility.
 
-- **[CloudNativePG (`cloudnative-pg/cloudnative-pg`)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+- **[CloudNativePG (`cloudnative-pg/cloudnative-pg`)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
   CNCF sandbox Apache-2.0 Kubernetes operator supporting multi-cluster PostgreSQL disaster recovery, synchronous quorum standbys, and continuous S3/GCS WAL archiving.
 
-- **[Patroni (`patroni/patroni`)](https://github.com/patroni/patroni)** [![GitHub stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
+- **[Patroni (`patroni/patroni`)](https://github.com/patroni/patroni)** [![GitHub_Stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
   MIT-licensed template for PostgreSQL High Availability automating cross-region standby cascading replication and consensus-backed failover across cloud availability zones.
 
-- **[LiteFS (`superfly/litefs`)](https://github.com/superfly/litefs)** [![GitHub stars](https://img.shields.io/github/stars/superfly/litefs?style=social&color=white)](https://github.com/superfly/litefs/stargazers)  
+- **[LiteFS (`superfly/litefs`)](https://github.com/superfly/litefs)** [![GitHub_Stars](https://img.shields.io/github/stars/superfly/litefs?style=social&color=white)](https://github.com/superfly/litefs/stargazers)  
   Apache-2.0 FUSE-based distributed file system transparently intercepting SQLite transactions and replicating WAL frames across globally distributed edge nodes.
 
-- **[CrateDB (`crate/crate`)](https://github.com/crate/crate)** [![GitHub stars](https://img.shields.io/github/stars/crate/crate?style=social&color=white)](https://github.com/crate/crate/stargazers)  
+- **[CrateDB (`crate/crate`)](https://github.com/crate/crate)** [![GitHub_Stars](https://img.shields.io/github/stars/crate/crate?style=social&color=white)](https://github.com/crate/crate/stargazers)  
   Apache-2.0 distributed SQL database combining relational SQL querying with Lucene-backed automatic sharding and geo-partitioning for global time-series and IoT workloads.
 
-- **[Dqlite (`canonical/dqlite`)](https://github.com/canonical/dqlite)** [![GitHub stars](https://img.shields.io/github/stars/canonical/dqlite?style=social&color=white)](https://github.com/canonical/dqlite/stargazers)  
+- **[Dqlite (`canonical/dqlite`)](https://github.com/canonical/dqlite)** [![GitHub_Stars](https://img.shields.io/github/stars/canonical/dqlite?style=social&color=white)](https://github.com/canonical/dqlite/stargazers)  
   LGPL-3.0 high-availability, Raft-replicated SQLite engine written in C by Canonical featuring automatic leader election, streaming snapshots, and zero external dependencies.
 
-- **[OrioleDB (`orioledb/orioledb`)](https://github.com/orioledb/orioledb)** [![GitHub stars](https://img.shields.io/github/stars/orioledb/orioledb?style=social&color=white)](https://github.com/orioledb/orioledb/stargazers)  
+- **[OrioleDB (`orioledb/orioledb`)](https://github.com/orioledb/orioledb)** [![GitHub_Stars](https://img.shields.io/github/stars/orioledb/orioledb?style=social&color=white)](https://github.com/orioledb/orioledb/stargazers)  
   MIT-licensed cloud-native storage engine for PostgreSQL eliminating transaction ID wraparound and buffer-mapping bottlenecks with undo logs and decoupled S3 object storage.
 
-- **[pglogical (`2ndQuadrant/pglogical`)](https://github.com/2ndQuadrant/pglogical)** [![GitHub stars](https://img.shields.io/github/stars/2ndQuadrant/pglogical?style=social&color=white)](https://github.com/2ndQuadrant/pglogical/stargazers)  
+- **[pglogical (`2ndQuadrant/pglogical`)](https://github.com/2ndQuadrant/pglogical)** [![GitHub_Stars](https://img.shields.io/github/stars/2ndQuadrant/pglogical?style=social&color=white)](https://github.com/2ndQuadrant/pglogical/stargazers)  
   PostgreSQL-licensed logical streaming replication extension enabling multi-master bidirectional replication, selective table synchronization, and cross-region PostgreSQL topologies.
 
 ## ⭐ Star History
